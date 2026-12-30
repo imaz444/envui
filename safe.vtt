@@ -1,0 +1,10 @@
+WEBVTT
+
+00:00:00.250 --> 00:00:05.575
+Doctor checks your commands, and finds folders on your PATH that no longer exist.
+
+00:00:06.025 --> 00:00:10.475
+And before every change to your PATH, EnvUI saves the old one.
+
+00:00:10.925 --> 00:00:14.425
+Something wrong? Press Restore, and you have it back.

@@ -1,0 +1,10 @@
+WEBVTT
+
+00:00:00.250 --> 00:00:04.900
+You have a script that does the job. You just never remember where it is.
+
+00:00:05.350 --> 00:00:08.325
+Give it a short name, and point to the file.
+
+00:00:08.775 --> 00:00:15.950
+EnvUI shows exactly what it will create. Press Add, and it checks that the name works in a new terminal.

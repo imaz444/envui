@@ -1,0 +1,10 @@
+WEBVTT
+
+00:00:00.250 --> 00:00:05.400
+This list shows every command your PATH can find, and which tool it belongs to.
+
+00:00:05.850 --> 00:00:11.625
+Some tools are installed, but no terminal can find them. EnvUI marks those.
+
+00:00:12.075 --> 00:00:14.975
+One click adds their folder to your PATH.

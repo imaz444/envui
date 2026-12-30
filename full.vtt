@@ -1,0 +1,70 @@
+WEBVTT
+
+00:00:00.250 --> 00:00:04.150
+EnvUI. Your scripts, by name, in every terminal.
+
+00:00:04.800 --> 00:00:09.450
+You have a script that does the job. You just never remember where it is.
+
+00:00:09.900 --> 00:00:12.875
+Give it a short name, and point to the file.
+
+00:00:13.325 --> 00:00:20.500
+EnvUI shows exactly what it will create. Press Add, and it checks that the name works in a new terminal.
+
+00:00:21.450 --> 00:00:27.325
+Will it really work? Press Test, and EnvUI looks the name up the way a new terminal would.
+
+00:00:27.775 --> 00:00:32.600
+Add some arguments, run it, and read what it says. No terminal needed.
+
+00:00:33.550 --> 00:00:38.950
+Or skip the terminal completely. Put the script in the Explorer right-click menu.
+
+00:00:39.400 --> 00:00:43.325
+Pick the command, write the label, and choose where it appears.
+
+00:00:43.775 --> 00:00:47.475
+A preview shows the menu before anything is saved.
+
+00:00:47.925 --> 00:00:53.925
+Save it, and your entry is in the menu. On Windows eleven, it is under Show more options.
+
+00:00:54.883 --> 00:00:59.058
+This page also lists what other programs put in that menu.
+
+00:00:59.508 --> 00:01:02.133
+Something you never use? Hide it.
+
+00:01:02.583 --> 00:01:06.608
+Changed your mind? Restore defaults puts back what was there.
+
+00:01:07.567 --> 00:01:12.717
+This list shows every command your PATH can find, and which tool it belongs to.
+
+00:01:13.167 --> 00:01:18.942
+Some tools are installed, but no terminal can find them. EnvUI marks those.
+
+00:01:19.392 --> 00:01:22.292
+One click adds their folder to your PATH.
+
+00:01:23.250 --> 00:01:26.475
+Too many commands? Group them into profiles.
+
+00:01:26.925 --> 00:01:31.050
+Switch a profile off, and its commands leave your new terminals.
+
+00:01:31.500 --> 00:01:33.875
+Switch it on, and they are back.
+
+00:01:34.833 --> 00:01:40.158
+Doctor checks your commands, and finds folders on your PATH that no longer exist.
+
+00:01:40.608 --> 00:01:45.058
+And before every change to your PATH, EnvUI saves the old one.
+
+00:01:45.508 --> 00:01:49.008
+Something wrong? Press Restore, and you have it back.
+
+00:01:49.967 --> 00:01:55.292
+EnvUI is free, for Windows. Download it, and give your first script a name.
