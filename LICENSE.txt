@@ -1,0 +1,23 @@
+EnvUI licence
+
+Copyright (c) 2026 the maker of EnvUI. All rights reserved.
+
+EnvUI is free to use, but it is not open source.
+
+You may
+- install and use EnvUI on as many of your own devices as you like, at home and at work, at no cost;
+- share the link to EnvUI's official download page.
+
+Without written permission you may not
+- sell, rent or sublicense EnvUI, or publish copies of it somewhere else;
+- change EnvUI, or publish something made from it;
+- take EnvUI apart to get at its source code, except where the law allows this whatever a licence says;
+- use EnvUI's name or icon for another product.
+
+Parts made by others
+EnvUI contains programs made by others. They keep their own licences, and nothing here limits the rights those
+licences give you. They are listed in THIRD-PARTY.txt, which is installed next to the program.
+
+No warranty
+EnvUI is provided as it is, without any warranty. As far as the law allows, its maker is not
+liable for damage that comes from using it or from not being able to use it.
